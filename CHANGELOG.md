@@ -1,5 +1,18 @@
 # Changelog
 
+## [7.0.1](https://github.com/rolehippie/loki/compare/v7.0.0...v7.0.1) (2026-11-30)
+
+* automated readme update [skip ci] ([e366663](https://github.com/rolehippie/loki/commit/e366663572eb6a3fad9510352e2f9eee37151141))
+* automated release update [skip ci] ([30b9194](https://github.com/rolehippie/loki/commit/30b91946d2bb55c3c40e45468c263966533a4621))
+
+### Dependencies
+
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#175](https://github.com/rolehippie/loki/issues/175)) ([99d8cdf](https://github.com/rolehippie/loki/commit/99d8cdf7181eb0691068cb673db83e1d877e043d))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#176](https://github.com/rolehippie/loki/issues/176)) ([faf6972](https://github.com/rolehippie/loki/commit/faf69725ddcb221f350775b859c2d519a9dc3a4a))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#177](https://github.com/rolehippie/loki/issues/177)) ([53644c7](https://github.com/rolehippie/loki/commit/53644c7888adb859bf8a9c5809159419e2731d52))
+* **mise:** update dependency prek to v0.5.12 ([#178](https://github.com/rolehippie/loki/issues/178)) ([4a771de](https://github.com/rolehippie/loki/commit/4a771deb70717797625418114aa83816604b9eb9))
+* **patch:** update dependency grafana/loki to v3.7.11 ([#179](https://github.com/rolehippie/loki/issues/179)) ([f3159fe](https://github.com/rolehippie/loki/commit/f3159fe52bf675820ec7f80ea227f7c32e43b1c6))
+
 ## [7.0.0](https://github.com/rolehippie/loki/compare/v6.8.1...v7.0.0) (2026-11-16)
 
 * automated readme update [skip ci] ([71cc3a3](https://github.com/rolehippie/loki/commit/71cc3a39c3e28ad9d0361cfa1fdaeb8f63132516))
